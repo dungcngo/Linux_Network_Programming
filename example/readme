@@ -1,0 +1,3 @@
+To illustrate how sockets work, we write a sever program and a client program. 
+
+The server will listen on a port, and the client will connect to it and send/receive data.
